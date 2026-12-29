@@ -1,6 +1,6 @@
 /* Prompt Copy service worker — offline app shell.
    Bump VERSION to force clients to drop old caches. User data lives in IndexedDB, never here. */
-const VERSION = "pc-v7";
+const VERSION = "pc-v8";
 const CACHE = "prompt-copy-" + VERSION;
 
 self.addEventListener("install", (e) => {
