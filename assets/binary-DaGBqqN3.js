@@ -1,0 +1,1 @@
+import{B as r}from"./BinaryModule-DMhzYB6c-CBZUkcX9.js";import"./index-FM_h2I7E.js";var a=new URL(""+new URL("harper_wasm_bg-BnO2gAsz.wasm",import.meta.url).href,import.meta.url).href,t=r.create(a,"full");export{t as binary};
